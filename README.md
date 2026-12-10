@@ -2,6 +2,8 @@
 
 An end-to-end automated B2B cold email outreach pipeline built with **n8n**, **Google Sheets**, **Google Drive**, and **Google Gemini (Flash 2.5)**. The workflow filters pending leads, generates context-aware personalized emails using AI, attaches relevant documents, dispatches messages via Gmail, and updates tracking records automatically to prevent duplicates.
 
+<img width="1188" height="727" alt="image" src="https://github.com/user-attachments/assets/e6200229-3368-4540-8565-97dbe32682ac" />
+
 ## Workflow Overview
 
 The workflow executes a sequential, stateful pipeline to ensure data integrity and personalized communication:
